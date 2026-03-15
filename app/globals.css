@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --animate-orb-drift-1: orb-drift-1 30s infinite alternate ease-in-out;
+  --animate-orb-drift-2: orb-drift-2 35s infinite alternate ease-in-out;
+  --animate-orb-drift-3: orb-drift-3 25s infinite alternate ease-in-out;
+  --animate-shimmer: shimmer 3s linear infinite;
+
+  @keyframes orb-drift-1 {
+    0% { transform: translate(0, 0) scale(1); }
+    100% { transform: translate(10%, 10%) scale(1.1); }
+  }
+
+  @keyframes orb-drift-2 {
+    0% { transform: translate(0, 0) scale(1); }
+    100% { transform: translate(-10%, 15%) scale(1.05); }
+  }
+
+  @keyframes orb-drift-3 {
+    0% { transform: translate(0, 0) scale(1); }
+    100% { transform: translate(15%, -10%) scale(1.15); }
+  }
+
+  @keyframes shimmer {
+    from { background-position: 200% center; }
+    to { background-position: -200% center; }
+  }
+}
